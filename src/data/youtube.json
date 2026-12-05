@@ -82,7 +82,9 @@
       "youtubeId": "8KxypC53Qh8",
       "kind": "short",
       "title": "Rattletree School of Marimba",
-      "description": [],
+      "description": [
+        "A band plays mbira music beautifully from Rattletree School of Marimba"
+      ],
       "publishedAt": "2026-11-26T21:00:07Z",
       "durationSeconds": 102,
       "hd": true,
@@ -92,7 +94,9 @@
       "youtubeId": "t_BGEQGpsSw",
       "kind": "short",
       "title": "mbira music",
-      "description": [],
+      "description": [
+        "Joel Laviolette explains his musical journey from his discovery of mbira music to starting a school of music. He also recalls his time in Zimbabwe and his teacher Matemai."
+      ],
       "publishedAt": "2026-11-24T13:55:10Z",
       "durationSeconds": 30,
       "hd": true,
